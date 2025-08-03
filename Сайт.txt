@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Сайт скретчера el_probema228</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+
+<h1>Привет! Я <a href="https://scratch.mit.edu/users/el_problema228/">el_problema228</a>и это мой сайт</h1>
+
+<p style="color:red;">Надеюсь, он тебе понравится!</p>
+
+<p>&#128512;</p>
+
+</body>
+</html>
